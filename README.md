@@ -107,7 +107,7 @@ Collections include
 * Expenses
 * Contacts
 
-# tested APIs in postman
+# tested APIs in APIdog
 
 POST http://localhost:5000/api/auth/register
 
@@ -270,8 +270,6 @@ MongoDB Atlas
 Success Response
 ```
 
-
- # f
  # Prerequisites
 
 Make sure you have installed:
